@@ -1,0 +1,27 @@
+# Python byte-code and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Pytest and cache
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+
+# Dataset (raw images and processed YOLO files must not be committed)
+data/raw/
+data/processed/
+data/NEU-DET/
+
+# Training runs, weights, and temporary artifacts
+runs/
+*.pt
+!yolov8n.pt
+.ultralytics/
